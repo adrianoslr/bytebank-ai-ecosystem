@@ -1,0 +1,10 @@
+[
+  {"question": "Qual é o limite do Pix durante a noite?", "expected_document_id": "POL-CONTA-002"},
+  {"question": "Quantos saques gratuitos tenho por mês?", "expected_document_id": "POL-CONTA-003"},
+  {"question": "Quando posso pedir revisão do limite do cartão?", "expected_document_id": "POL-CARTAO-001"},
+  {"question": "Como contestar uma compra que não reconheço?", "expected_document_id": "POL-CARTAO-002"},
+  {"question": "Posso alterar o vencimento da fatura?", "expected_document_id": "POL-CARTAO-003"},
+  {"question": "O que preciso para abrir uma conta?", "expected_document_id": "POL-CONTA-001"},
+  {"question": "Como recuperar a senha do aplicativo?", "expected_document_id": "FAQ-APP-001"},
+  {"question": "Onde atualizo meu endereço?", "expected_document_id": "FAQ-CAD-001"}
+]

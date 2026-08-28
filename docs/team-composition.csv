@@ -1,0 +1,13 @@
+papel,quantidade,missao,competencias,accountable_por,participacao
+Head de Dados e IA,1,Estratégia e accountability executiva,"portfólio; risco; liderança",estratégia,A
+Product Manager de IA,1,Priorizar valor e operação,"produto; métricas; discovery",produto,R
+AI/ML Engineer,3,Construir e avaliar RAG e agentes,"Python; NLP; avaliação; LLMOps",solução,R
+Data Engineer,2,Operar ingestão e qualidade,"pipelines; catálogo; lineage",dados,R
+MLOps/Platform Engineer,1,Automatizar entrega e observabilidade,"CI/CD; cloud; SRE",plataforma,R
+AI Governance Lead,1,Gerir risco e evidências,"LGPD; controles; auditoria",governança,A
+Security Engineer,1,Proteger identidades dados e ferramentas,"IAM; AppSec; threat modeling",segurança,A
+UX/Conversation Designer,1,Projetar conversa e handoff,"conteúdo; acessibilidade; pesquisa",experiência,R
+QA/Red Team Analyst,1,Testar regressões e abuso,"automação; red team; análise",qualidade,R
+SME de Produtos,Federado,Validar regras bancárias,"contas; cartões; atendimento",conteúdo,A
+Jurídico e DPO,Federado,Validar base legal e direitos,"LGPD; contratos; regulação",privacidade,C
+Operações de Atendimento,Federado,Revisar e escalar casos,"operações; fraude; relacionamento",HITL,R

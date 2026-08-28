@@ -1,0 +1,6 @@
+{
+  "query_count": 8,
+  "recall_at_k": 1.0,
+  "mean_reciprocal_rank": 1.0,
+  "citation_coverage": 1.0
+}
